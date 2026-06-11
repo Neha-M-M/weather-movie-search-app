@@ -1,0 +1,89 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Segoe UI', sans-serif;
+  background:#ffe4ec;
+  color:#4a154b;
+  padding:30px;
+}
+
+section{
+  max-width:800px;
+  margin:auto;
+  margin-bottom:50px;
+}
+
+h1{
+  margin-bottom:15px;
+  color:#d63384;
+}
+
+input{
+  padding:10px;
+  width:250px;
+  border:2px solid #ff69b4;
+  border-radius:8px;
+  font-size:16px;
+}
+
+button{
+  padding:10px 15px;
+  border:none;
+  border-radius:8px;
+  background:#ff69b4;
+  color:white;
+  cursor:pointer;
+  margin-left:10px;
+  font-size:16px;
+}
+
+button:hover{
+  background:#ff1493;
+}
+
+.weather-card,
+.movie-card{
+  background:#ffc0cb;
+  padding:15px;
+  border-radius:12px;
+  margin-top:15px;
+  box-shadow:0 4px 8px rgba(0,0,0,0.1);
+}
+
+.weather-card h2,
+.movie-card h3{
+  color:#c71585;
+}
+
+.movie-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(150px,1fr));
+  gap:15px;
+  margin-top:20px;
+}
+
+.movie-card{
+  text-align:center;
+}
+
+.movie-card img{
+  width:100%;
+  border-radius:8px;
+}
+
+.error{
+  color:#d1005d;
+  margin-top:10px;
+  font-weight:bold;
+}
+
+footer{
+  text-align:center;
+  margin-top:40px;
+  color:#c71585;
+  font-weight:bold;
+}
